@@ -1,49 +1,8 @@
-```hcl
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-*.lock.hcl
+```
+# Generated/Temporary data files
+*.json
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Dependencies
-node_modules/
-vendor/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
 *.tmp
-
-# Build artifacts
-dist/
-build/
-target/
-out/
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.venv/
-venv/
-.env/
+*.log
 ```
