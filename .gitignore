@@ -1,9 +1,1 @@
-```
-# Temporary shell scripts
-*_*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-```
+Nothing should be ignored based on the provided file changes. The added file 'yxwjp6de1v.py' is a Python source file that should be tracked in version control.
