@@ -1,29 +1,51 @@
 ```
-# Elixir/Mix specific
-ebin/
-*.ez
-.erlang.cookie
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
 # Dependencies
-deps/
-_build/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
+# Distribution
+dist/
+build/
+target/
+*.jar
+*.war
+*.zip
+*.tar.gz
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Test files
+*.class
+Test*.java
 ```
