@@ -1,12 +1,1 @@
-```json
-{
-  "server-config.json": {
-    "ignore": false,
-    "type": "config"
-  },
-  "u3o1t0s2yt.json": {
-    "ignore": false,
-    "type": "config"
-  }
-}
-```
+Nothing should be ignored since only a Python source file (.py) was added.
