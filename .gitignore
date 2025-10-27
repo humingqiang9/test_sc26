@@ -1,15 +1,5 @@
-```
-# Dependencies
-node_modules/
+(button-style-23847.css is a source file, so no .gitignore needed)
 
-# Build artifacts
-node_modules/@openzeppelin/contracts/build/
+```css
 
-# Package lock file
-package-lock.json
-
-# Environment files
-.env
-.env.local
-*.env.*
 ```
