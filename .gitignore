@@ -1,28 +1,5 @@
-```
-# Dependencies
-node_modules/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Package manager
-package-lock.json
-
-# Logs
-*.log
-
-# Editor
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
+```gitignore
+# PowerShell related
+*.ps1
+!get_user_info.ps1
 ```
