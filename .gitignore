@@ -1,5 +1,28 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Package manager
+package-lock.json
+
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
 ```
