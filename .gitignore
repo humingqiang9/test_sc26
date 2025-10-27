@@ -1,12 +1,19 @@
-```json
-{
-  "server-config.json": {
-    "ignore": false,
-    "type": "config"
-  },
-  "u3o1t0s2yt.json": {
-    "ignore": false,
-    "type": "config"
-  }
-}
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
