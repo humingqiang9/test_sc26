@@ -1,38 +1,43 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# Jenkins related
+Jenkinsfile_*
 
-# Test files (if they follow common patterns)
-*.pytest_cache/
-.pytest_cache/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Coverage reports
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
 .coverage
 coverage/
 htmlcov/
 
-# Distribution artifacts
+# Build artifacts
 dist/
 build/
 *.egg-info/
 
-# Virtual environments
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
 ```
