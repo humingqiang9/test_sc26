@@ -1,3 +1,9 @@
-(matrix_mult_12345.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Temporary shell scripts
+*_*.sh
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+```
