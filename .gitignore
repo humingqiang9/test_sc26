@@ -1,38 +1,4 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Test files (if they follow common patterns)
-*.pytest_cache/
-.pytest_cache/
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
-
-# Virtual environments
-venv/
-.venv/
+# JSON response files
+*.json
 ```
