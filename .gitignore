@@ -1,11 +1,46 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.mem
+*.so
+*.dll
+*.dylib
+*.o
+*.a
+*.lib
+*.obj
+
+# Julia package directories
+.julia/
+.julia_scratch/
+.julia_registry/
+
+# Build artifacts
+build/
+dist/
+target/
+out/
+
+# Dependencies
+deps/
+test/
+docs/build/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
 ```
