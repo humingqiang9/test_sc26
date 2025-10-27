@@ -1,12 +1,14 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Temporary files
-*.tmp
-*.temp
+# Editors
+*.swp
+*.swo
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
 ```
