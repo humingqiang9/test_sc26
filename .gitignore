@@ -1,26 +1,49 @@
-```
-# Compiled files
-*.plc
-
-# Dependencies
-cpan/
-local/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```hcl
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*.lock.hcl
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# OS
+# Dependencies
+node_modules/
+vendor/
+
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Build artifacts
+dist/
+build/
+target/
+out/
+
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+.env/
 ```
