@@ -1,9 +1,5 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# JSON files that might be temporary/config
-*.json
+# Configuration files
+*.yml
+*.yaml
 ```
