@@ -1,4 +1,29 @@
 ```
-# Generated timestamp files
-user_data_*.txt
+# Elixir/Mix specific
+ebin/
+*.ez
+.erlang.cookie
+
+# Dependencies
+deps/
+_build/
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
