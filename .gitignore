@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Terraform files
+*.tf
+!*.tf
+
+# Temporary/VCS related
+"vm_resource_$(date
 ```
