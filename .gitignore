@@ -1,38 +1,22 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+```gitignore
+# PowerShell script artifacts
+*.ps1
 
-# Test files (if they follow common patterns)
-*.pytest_cache/
-.pytest_cache/
-
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Distribution artifacts
-dist/
-build/
-*.egg-info/
-
-# Virtual environments
-venv/
-.venv/
+# System files
+.DS_Store
+Thumbs.db
 ```
