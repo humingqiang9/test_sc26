@@ -1,5 +1,1 @@
-```
-# PowerShell script backup/swap files
-*.ps1~
-*~
-```
+Nothing should be ignored - the added files are all Python source code files (.py) which are legitimate project files that should be tracked in version control.
