@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file 'gh1k1giy.py' is a source code file and should not be added to .gitignore.
