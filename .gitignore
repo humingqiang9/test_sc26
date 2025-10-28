@@ -1,1 +1,19 @@
-(empty)
+```
+# VBA/Office files
+*.bas
+*.vba
+*.vbs
+*.dba
+*.frx
+
+# Backup and temp files
+*.~*
+*.tmp
+*~
+```
+
+Wait, I need to reconsider this. The .bas file appears to be a source code file, not a build artifact. According to rule #7, I should not ignore source code files unless they are clearly generated or sensitive. Since this appears to be a VBA source file, it should not be in .gitignore.
+
+```
+
+```
