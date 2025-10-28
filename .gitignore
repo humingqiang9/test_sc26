@@ -1,34 +1,24 @@
 ```
-# Zig build artifacts
-zig-*/
-*.zig
+# Compiled and build artifacts
+*.vcd
+*.o
+*.obj
+*.bin
+*.out
 
-# Build directories
+# Dependencies and build directories
 build/
 dist/
 target/
 
-# Compressed archives
-*.tar.xz
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # Environment
 .env
