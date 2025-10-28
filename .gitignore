@@ -1,5 +1,61 @@
 ```
-# PowerShell script backup/swap files
-*.ps1~
+# Jenkins artifacts
+*.log
+*.tmp
 *~
+# Environment
+.env
+.env.local
+.env.*
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+# Build directories
+dist/
+build/
+target/
+# Editors
+.vscode/
+.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+# Compiled files
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+# Archives
+*.zip
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.gz
+*.tgz
+*.rar
+*.7z
+*.bz2
+*.xz
+*.Z
+*.lz
+*.lzh
+*.cab
+*.arj
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Testing
+.mypy_cache/
+.pytest_cache/
 ```
