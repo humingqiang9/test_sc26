@@ -1,12 +1,10 @@
-```json
-{
-  "server-config.json": {
-    "ignore": false,
-    "type": "config"
-  },
-  "u3o1t0s2yt.json": {
-    "ignore": false,
-    "type": "config"
-  }
-}
+```
+# JSON files that might be temporary or generated
+*.json
+
+# Temp files
+*.tmp
+
+# Logs
+*.log
 ```
