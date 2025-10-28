@@ -1,37 +1,26 @@
 ```
 # Compiled and build artifacts
-*.fs
-*.fsi
-*.fsx
-*.exe
-*.dll
-*.so
+*.rds
+*.RData
 *.o
-*.obj
-*.out
-*.pyc
-*.class
+*.so
+*.dll
+*.a
+*.dylib
+*.tar.gz
+dist/
+build/
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+.Rprofile
+.Renviron
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 # Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
-# Build directories
-dist/
-build/
+.Rhistory
+.Rapp.history
+# R-specific
+.Rproj.user/
+*.Rproj
 ```
