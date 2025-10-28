@@ -1,1 +1,73 @@
-Nothing should be ignored based on the provided file changes. The added file `dAa1n1Hbo6.cs` is a source code file (C#) which should not be ignored, and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.log
+*.tmp
+*.out
+*.bin
+*.obj
+*.o
+
+# Simulation and synthesis outputs
+sim/
+sim_build/
+build/
+target/
+*.pb
+
+# Dependencies and packages
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+```
