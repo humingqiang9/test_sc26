@@ -1,22 +1,72 @@
 ```
-# Temporary/perl backup files
-*.$$$
-*.pl~
+# Compiled and build artifacts
+*.mex*
+*.obj
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+octave-workspace/
+__pycache__/
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
 
 # Logs and temp files
-*.tmp
 *.log
-
-# Environment
-.env
-.env.local
-.env.*
+*.tmp
+*.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
 
-# OS generated files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+
+# System files
 .DS_Store
 Thumbs.db
+
+# Archives
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
