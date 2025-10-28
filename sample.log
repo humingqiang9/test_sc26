@@ -1,0 +1,10 @@
+2023-10-28 10:00:00 INFO Application started
+2023-10-28 10:01:23 DEBUG Processing request
+2023-10-28 10:02:45 ERROR Database connection failed
+2023-10-28 10:03:12 INFO User login successful
+2023-10-28 10:04:30 WARNING Low disk space
+2023-10-28 10:05:45 ERROR Failed to process payment
+2023-10-28 10:06:20 ERROR Invalid user credentials
+2023-10-28 10:07:10 INFO System backup completed
+2023-10-28 10:08:30 FATAL Server crashed
+2023-10-28 10:09:15 ERROR Unable to connect to external service
