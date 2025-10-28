@@ -1,3 +1,37 @@
-(matrix_mult_12345.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Zig build artifacts
+zig-*/
+*.zig
 
-(empty — output nothing)
+# Build directories
+build/
+dist/
+target/
+
+# Compressed archives
+*.tar.xz
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
+```
