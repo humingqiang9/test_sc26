@@ -1,33 +1,24 @@
 ```
-# Dart tooling
-.dart_tool/
-.packages
-
-# Dependencies
-pubspec.lock
-
-# Build artifacts
-build/
-dist/
-*.dart.js
-*.dart.js.map
-
-# Logs and temp files
-*.log
-*.tmp
-
 # Environment
 .env
 .env.local
 *.env.*
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.jenkins/
 ```
