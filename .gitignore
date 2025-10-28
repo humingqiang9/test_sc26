@@ -1,4 +1,23 @@
 ```
-test_*.js
-test_*.txt
+# Temporary files
+*.pp~
+temp_*.pp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
