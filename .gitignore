@@ -1,8 +1,18 @@
 ```
-# Terraform files
-*.tf
-!*.tf
+# Dependencies
+node_modules/
 
-# Temporary/VCS related
-"vm_resource_$(date
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
