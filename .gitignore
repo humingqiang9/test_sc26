@@ -1,1 +1,35 @@
-Nothing to output - the change list contains only a source code file (.adb) which should not be ignored.
+```
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Backup files
+*~
+.#*
+.*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+*.nib
+*~
+.\#*
+*#
+*.tmp
+*.bak
+*.swp
+*.swo
+```
