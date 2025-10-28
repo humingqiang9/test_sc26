@@ -1,5 +1,4 @@
-```yaml
-# Kubernetes manifests
-*.yaml
-*.yml
+```toml
+# Configuration files
+config_*.toml
 ```
