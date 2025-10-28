@@ -1,4 +1,12 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```
