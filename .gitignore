@@ -1,9 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# JSON files that might be temporary/config
-*.json
-```
+(lambda_ikm1e92ran.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
