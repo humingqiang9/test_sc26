@@ -1,51 +1,35 @@
 ```
 # Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
+*.solc
+*.bin
+*.abi
+*.json
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Coverage
+# Editors
+.vscode/
+.idea/
+
+# Coverage and testing
 coverage/
 htmlcov/
-.coverage
-
-# Distribution
-dist/
-build/
-target/
-*.jar
-*.war
-*.zip
-*.tar.gz
+*.coverage
+.pytest_cache/
+.mypy_cache/
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Test files
-*.class
-Test*.java
 ```
