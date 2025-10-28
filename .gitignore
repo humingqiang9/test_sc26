@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files are source code files (.py and .go) which should be tracked in version control.
+```
+# Protocol buffer files
+*.proto
+```
