@@ -1,4 +1,43 @@
-```
-# JSON response files
-*.json
+```fsharp
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.exe.config
+*.dll.config
+*.nupkg
+*.snupkg
+
+# Output directory
+bin/
+obj/
+out/
+
+# Dependencies
+packages/
+.nuget/
+.nuget/packages/
+
+# Editor files
+.vs/
+.vscode/
+*.userprefs
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Configuration
+.config/
+.local/
 ```
