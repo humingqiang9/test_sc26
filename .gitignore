@@ -1,4 +1,32 @@
 ```
-# XML files
-*.xml
+# Dependencies
+node_modules/
+
+# Package manager
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
 ```
