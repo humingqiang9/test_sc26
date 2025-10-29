@@ -1,5 +1,10 @@
-(numbers_loop_abc123.f90 is a source code file, so no .gitignore rules needed)
+```
+# Web artifacts
+*.html
 
-```gitignore
+# Temp files
+*.tmp
 
+# Logs
+*.log
 ```
