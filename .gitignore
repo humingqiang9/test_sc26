@@ -1,33 +1,31 @@
 ```
 # Compiled and build artifacts
-*.mex*
+*.rds
+*.RData
 *.o
-*.obj
-*.out
+*.so
+*.dll
+*.a
+*.dylib
+*.zip
 
 # Dependencies
-*.m~
-*.mat
+.Rprofile
+.Rproj.user/
+.Rhistory
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Backup files
-*~
-\#*\#
-.DS_Store
-Thumbs.db
+# R-specific
+.Rproj.user/
+.Rhistory
+.RData
+.rds
 ```
