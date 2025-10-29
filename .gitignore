@@ -1,4 +1,8 @@
 ```
-# Compiled files
-*.fs
+# Temporary files
+*.tmp
+*.sh
+
+# Logs
+*.log
 ```
