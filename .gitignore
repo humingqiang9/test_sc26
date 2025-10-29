@@ -1,4 +1,6 @@
 ```
 # Compiled and build artifacts
-*.pp
+*.o
+*.obj
+*.asm
 ```
