@@ -1,4 +1,4 @@
 ```
-*.txt
-*.cpp
+# Compiled and build artifacts
+*.fs
 ```
