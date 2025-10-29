@@ -1,19 +1,95 @@
 ```
-# VBA/Office files
-*.bas
-*.vba
-*.vbs
-*.dba
-*.frx
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+*.pyc
+*.class
+*.obj
+*.out
+*.a
+*.lib
 
-# Backup and temp files
-*.~*
+# Dependencies
+venv/
+.venv/
+env/
+.conda/
+.Rproj.user/
+.Rhistory
+
+# Logs and temp files
+*.log
 *.tmp
-*~
-```
+*.swp
+*.swo
+*.bak
+*.~*
 
-Wait, I need to reconsider this. The .bas file appears to be a source code file, not a build artifact. According to rule #7, I should not ignore source code files unless they are clearly generated or sensitive. Since this appears to be a VBA source file, it should not be in .gitignore.
+# Environment
+.env
+.env.local
+.env.*
 
-```
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
+# Build and distribution
+build/
+dist/
+target/
+out/
+bin/
+lib/
+
+# Cache directories
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.npm
+.nuxt/
+.next/
+.vuepress/dist
+public/dist
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Compression and archives
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
