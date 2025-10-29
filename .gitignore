@@ -1,32 +1,14 @@
-```
-# Dependencies
-node_modules/
-
-# Package manager
-package-lock.json
-
+```powershell
+# PowerShell modules and dependencies
+Modules/
+# Logs and temp files
+*.log
+*.tmp
 # Environment
 .env
 .env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# IDE
+*.env.*
+# Editors
 .vscode/
 .idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-target/
 ```
