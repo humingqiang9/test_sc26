@@ -1,1 +1,4 @@
-Nothing should be ignored in this case, as the added files are both source code files (.vue files) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# SQL dump files
+*.sql
+```
