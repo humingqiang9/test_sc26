@@ -1,1 +1,23 @@
-Nothing to output - the change list contains only a source file (.py) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+
+# Other common LaTeX temp files
+*~
+*.backup
+*.bak
+```
