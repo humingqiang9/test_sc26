@@ -1,1 +1,7 @@
-(empty)
+```
+# GraphQL schema files are source code - don't ignore them
+# schema.graphql and f0VAZI6Om07o.graphql should be tracked
+
+# No build artifacts, dependencies, or temp files detected in changes
+# Only GraphQL schema files were added, which are source code
+```
