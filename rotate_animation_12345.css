@@ -1,0 +1,51 @@
+/* CSS Rotation Animation */
+
+.rotating-element {
+  width: 100px;
+  height: 100px;
+  background-color: #3498db;
+  border-radius: 50%;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Alternative rotating animation with different styling */
+.rotating-box {
+  width: 80px;
+  height: 80px;
+  background-color: #e74c3c;
+  margin: 20px;
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Continuous rotating animation */
+.continuous-rotate {
+  display: inline-block;
+  animation: continuousRotate 4s linear infinite;
+}
+
+@keyframes continuousRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
