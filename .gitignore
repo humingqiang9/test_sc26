@@ -1,33 +1,15 @@
-```powershell
-# PowerShell temp files
-*.tmp
-*.temp
-
-# PowerShell cache and modules
-Modules/
-*.psd1
-*.psm1
-
-# Random output files
-date_time_output_*.ps1
-
-# Logs
+```
+# LaTeX build artifacts
+*.aux
 *.log
-
-# Temp files
-*.tmp
-*.temp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
