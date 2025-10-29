@@ -1,4 +1,80 @@
 ```
-*.pyc
+# Julia dependencies and build artifacts
+julia-*/
+!julia-*.jl
+
+# Compiled libraries and binaries
+*.so
+*.so.*
+*.dll
+*.exe
+*.out
+
+# Compressed files
+*.tar.gz
+*.zip
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.Z
+*.lz
+*.lzo
+*.tar
+*.tgz
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python cache (if any Python components)
 __pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+build/
+dist/
+target/
+bin/
+
+# Test and cache directories
+.mypy_cache/
+.pytest_cache/
+.nyc_output/
+coverage/
+
+# Compression artifacts
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
 ```
