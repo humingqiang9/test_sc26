@@ -1,35 +1,8 @@
 ```
-# Temp files
+# VBA and Office files
+*.vba
 *.tmp
-*.swp
-*.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-.#*
-.*.swp
-
-# OS generated files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-.Trashes
-*.nib
-*~
-.\#*
-*#
-*.tmp
-*.bak
-*.swp
-*.swo
+# Random files
+random_filename.txt
 ```
