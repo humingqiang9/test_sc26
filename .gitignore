@@ -1,33 +1,24 @@
 ```
 # Compiled and build artifacts
-*.solc
-*.bin
-*.abi
-*.json
+*.o
+*.obj
+*.ali
+*.out
 
 # Dependencies
-node_modules/
+*.lib
+*.a
+*.so
+*.dll
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-
-# Coverage and testing
-coverage/
-htmlcov/
-*.coverage
-.pytest_cache/
-.mypy_cache/
 
 # System files
 .DS_Store
