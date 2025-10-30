@@ -1,9 +1,39 @@
 ```
-# Temporary shell scripts
-*_*.sh
+# Julia installation
+julia-*/
+!julia-*/share/julia/stdlib/v1.9/**/src/*.jl
+!julia-*/share/julia/stdlib/v1.9/**/test/*.jl
+!julia-*/share/julia/stdlib/v1.9/**/docs/**/*.md
+!julia-*/share/julia/stdlib/v1.9/**/README.md
+!julia-*/share/julia/stdlib/v1.9/**/LICENSE
+!julia-*/share/julia/stdlib/v1.9/**/Project.toml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Julia compiled files
+*.ji
+*.so
+
+# Compressed files
+*.tar.gz
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
