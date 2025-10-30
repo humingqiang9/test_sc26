@@ -1,32 +1,4 @@
 ```
 # Compiled and build artifacts
-*.class
-
-# Dependencies
-venv/
-.venv/
-__pycache__/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-coverage/
-htmlcov/
-*.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+*.fs
 ```
