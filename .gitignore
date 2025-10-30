@@ -1,12 +1,13 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Prolog compiled files
+*.pl.bak
+*.pro.bak
+*.qlf
+
+# Backup files
+*~
 
 # Temporary files
 *.tmp
 *.temp
-
-# Logs
-*.log
 ```
