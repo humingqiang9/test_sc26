@@ -1,9 +1,5 @@
 ```
-# Generated/Temporary files
-*.tmp
-*.temp
-
-# JavaScript specific
-*.js.map
-*.min.js
+# Zig compiler and related artifacts
+zig-*/
 ```
+zig.tar.xz
