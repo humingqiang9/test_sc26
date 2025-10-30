@@ -1,89 +1,11 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.cmxs
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.annot
-
-# OCaml build directories
-_dbuild/
-_build/
-*.native
-*.byte
-*.top
-
-# Dune build artifacts
-.dune/
-.dune-build/
-.dune-cache/
-
-# OPAM package manager
-.opam/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*
 
-# Environment
-.env
-.env.local
-*.env.*
+# Shell scripts (if they are temporary/generated)
+*.sh
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-_coverage/
-*.coverage
-htmlcov/
-.coverage.*
-
-# Distribution and packaging
-dist/
-*.tar.gz
-*.zip
-*.tar
-*.tgz
-*.tbz2
-*.tbz
-*.txz
-*.tlz
-*.tzst
-*.deb
-*.rpm
-*.pkg
-*.msi
-*.dmg
-*.app
-*.bin
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-*.nib
-*~
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Logs
+*.log
 ```
