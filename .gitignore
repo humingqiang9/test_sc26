@@ -1,14 +1,16 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Zig build artifacts
+zig-cache/
+zig-out/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.zig-cache/
 
 # Logs and temp files
 *.log
@@ -23,9 +25,6 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# Chef-specific
-.kitchen/
-chef/
-berks/
+*.swp
+*.swo
 ```
