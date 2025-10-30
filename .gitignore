@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The file `even_check.pl` is a Perl source code file and should not be ignored.
+```
+# User data files
+user_data/
+```
