@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.ex
+# XML files (if this is a generated/temporary file)
+*.xml
 ```
