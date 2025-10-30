@@ -1,8 +1,44 @@
 ```
-# Generated/Temporary data files
-*.json
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sil
+*.bc
+*.o
+*.dylib
+*.so
+*.a
+*.framework/
+
+# Dependencies
+Pods/
+Carthage/
+.swift-version
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Build directories
+build/
+dist/
+target/
 ```
