@@ -1,26 +1,23 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.d
-DerivedData/
-build/
-*.build/
+*.o
+*.obj
+*.out
+
 # Dependencies
-Packages/
+vendor/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
 # Editors
 .vscode/
 .idea/
-*.xcworkspace/
-xcuserdata/
 ```
