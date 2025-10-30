@@ -1,1 +1,50 @@
-Nothing to output - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
+*.egg-info/
+.eggs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+.coverage
+htmlcov/
+.coverage.*
+coverage.xml
+
+# Python specific
+*.py[cod]
+*$py.class
+*$py.o
+*$pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+nosetests.xml
+```
