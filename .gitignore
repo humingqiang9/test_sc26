@@ -1,8 +1,1 @@
-```
-# Generated/Temporary data files
-*.json
-
-# Logs and temp files
-*.tmp
-*.log
-```
+Nothing needs to be added to .gitignore for this change list. The added file 'pGr49H4Avs.jsx' is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
