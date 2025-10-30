@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing to ignore - the added file 'leXLVXZ5lBI9.vue' is a source code file with a .vue extension, which should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
