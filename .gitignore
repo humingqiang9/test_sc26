@@ -1,24 +1,10 @@
 ```
-# Compiled and build artifacts
-*.jar
-*.class
-*.o
-*.obj
-
-# Dependencies
-libs/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+# Terraform files
+*.tf
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.auto.tfvars
 ```
