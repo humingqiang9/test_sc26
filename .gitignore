@@ -1,39 +1,63 @@
 ```
-# Lua build artifacts
-*.luac
-
-# Temporary files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-
-# Dependency directories
-?.venv/
-venv/
-node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
 dist/
 build/
+# Dependencies
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+# Java
+*.class
+*.jar
+*.war
+*.ear
 target/
 .gradle/
-
+# C/C++
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
+# Rust
+target/
+# Go
+*.o
+*.a
+*.swp
+# Temporary files
+*.tmp
+*.temp
+*.log
 # System files
 .DS_Store
 Thumbs.db
-
 # Compressed files
 *.zip
 *.gz
@@ -53,8 +77,4 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
