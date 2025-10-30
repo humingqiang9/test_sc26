@@ -1,1 +1,23 @@
-Nothing to output - the added file 'ce8438a0-2baf-4844-83be-6e100ee460f9.vue' is a source code file (Vue component) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled and build artifacts
+*.pyc
+*.o
+*.obj
+*.asm
+*.out
+# Dependencies
+.venv/
+venv/
+node_modules/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+```
