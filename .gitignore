@@ -1,63 +1,55 @@
 ```
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-pipenv/
-Pipfile.lock
-poetry.lock
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
-*.so
+# Compiled and build artifacts
 *.pyc
-*.pyo
-*.pyd
-*.class
+__pycache__/
 *.o
 *.obj
+dist/
+build/
 *.exe
 *.dll
 *.so
 *.a
 *.out
 
-# Logs
+# Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# Logs and temp files
 *.log
-logs/
-coverage/
-htmlcov/
-.coverage
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
-.env.*
-.envrc
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
 
-# OS
+# System files
 .DS_Store
 Thumbs.db
 
-# Docker
-Dockerfile*
-docker-compose*.yml
-*.tar
-*.tar.gz
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
 *.zip
 *.gz
+*.tar
+*.tgz
 *.bz2
 *.xz
 *.7z
@@ -72,4 +64,8 @@ docker-compose*.yml
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
