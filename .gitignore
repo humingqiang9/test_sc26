@@ -1,1 +1,8 @@
-(lambda_ikm1e92ran.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Temporary/Generated files
+*.tmp
+*.temp
+
+# Docker related
+docker-compose-*.yml
+```
