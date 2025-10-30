@@ -1,1 +1,4 @@
-Nothing should be added to .gitignore as the only change is adding a PHP source file, which doesn't require any ignores.
+```
+# SQL dump files
+*.sql
+```
