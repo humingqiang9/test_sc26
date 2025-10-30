@@ -1,3 +1,37 @@
 ```
-*.xml
+# Ruby specific
+*.rb~
+*.rbc
+*.ruby
+.ruby-version
+.bundle/
+vendor/bundle/
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+vendor/
+.bundle/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
