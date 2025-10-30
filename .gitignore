@@ -2,18 +2,52 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+target/
+.mypy_cache/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Rust specific
+Cargo.lock
+*.rs.bk
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+Thumbs.db
 ```
