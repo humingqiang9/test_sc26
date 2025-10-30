@@ -1,4 +1,12 @@
 ```
-# Compiled and build artifacts
-*.ex
+# VBA files are source code - don't ignore them
+# .vba files are typically source code that should be version controlled
+
+# However, if there are any temporary files created during VBA development, we can ignore them
+*.tmp
+*.log
+*.bak
+*.~*
+Thumbs.db
+.DS_Store
 ```
