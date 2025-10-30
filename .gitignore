@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file `aDfOyY9s8HF2.lua` is a source code file that should be tracked in version control.
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.crud
+
+# Compressed files
+*.zip
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
