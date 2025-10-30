@@ -1,5 +1,25 @@
-```gitignore
-# PowerShell related
-*.ps1
-!get_user_info.ps1
+```
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
+*.cmxs
+*.exe
+*.out
+# Dune build directory
+_build/
+# OPAM local switch
+.opam/
+# Merlin configuration
+.merlin
+# Editor files
+*.swp
+*.swo
+*~
+# Logs
+*.log
+# Temporary files
+*.tmp
 ```
