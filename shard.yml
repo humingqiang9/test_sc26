@@ -1,0 +1,38 @@
+name: random_crystal_program
+version: 0.1.0
+
+description: |
+  A sample Crystal program demonstrating the use of the Shard package manager
+
+authors:
+  - Your Name <your.email@example.com>
+
+targets:
+  random_program:
+    main: random_program.cr
+
+dependencies:
+  # Example of potential external shards you could use
+  # comment out or remove these if not needed
+  # 
+  # kemal:
+  #   github: kemalcr/kemal
+  #   version: ~> 1.0.0
+  #
+  # crecto:
+  #   github: Crecto/crecto
+  #   version: ~> 0.10.0
+  #
+  # ameba:
+  #   github: crystal-ameba/ameba
+  #   version: ~> 1.0.0
+
+development_dependencies:
+  # Development dependencies (for testing, linting, etc.)
+  ameba:
+    github: crystal-ameba/ameba
+    version: ~> 1.5
+
+crystal: ">= 1.0.0"
+
+license: MIT

@@ -1,1 +1,31 @@
-Nothing should be ignored based on the provided file changes. The added files are all JavaScript source files (.js) which are legitimate project files that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the change list.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+*.so
+*.dylib
+*.dll
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
