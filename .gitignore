@@ -1,12 +1,18 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.min.css
+# TypeScript/JavaScript build artifacts
+*.js
+*.tsbuildinfo
+dist/
+build/
+out/
+lib/
+
+# Dependencies
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -17,36 +23,18 @@
 .vscode/
 .idea/
 
+# OS generated files
+.DS_Store
+Thumbs.db
+
 # Coverage reports
 coverage/
 htmlcov/
-.coverage
 
-# Dependency directories
-node_modules/
+# Python artifacts (if any Python files exist in project)
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
-env/
-venv/
-.venv/
-.ENV
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage
-nosetests.xml
-$py.class
-*.so
-*.egg-info/
-.eggs/
-dist/
-build/
-*.egg
-target/
-.gradle/
-julia-*/
-zig*/
 ```
