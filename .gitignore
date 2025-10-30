@@ -1,41 +1,29 @@
 ```
-# Compiled and build artifacts
+# Ruby specific
+*.rb~
+*.rbc
+*.gem
+*.so
 *.o
-*.obj
-*.out
-
-# Dependencies
-__pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
 *.class
-
-# Compression files
+*.jar
+*.war
+*.ear
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+*.obj
+*.a
+*.lib
+*.swp
+*.swo
+*.tmp
+*.log
 *.zip
 *.gz
 *.tar
@@ -58,4 +46,24 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+.vscode/
+.idea/
 ```
