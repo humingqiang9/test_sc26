@@ -1,11 +1,23 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-vendor/
+.venv/
+venv/
+node_modules/
+target/
+.mypy_cache/
+.pytest_cache/
+.cargo/
 
 # Logs and temp files
 *.log
@@ -20,4 +32,8 @@ vendor/
 # Editors
 .vscode/
 .idea/
+
+# Rust specific
+Cargo.lock
+*.rs.bk
 ```
