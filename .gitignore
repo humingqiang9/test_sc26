@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file `click-counter-abc123.vue` is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Fortran specific
+*.mod
+*.smod
+*.f90~
+*.for~
+```
