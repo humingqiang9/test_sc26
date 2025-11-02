@@ -1,12 +1,4 @@
 ```
-# SQL query files (if they are auto-generated)
-*.sql
-
-# If this is a database project, you might want to be more specific
-# For now, assuming this single SQL file doesn't need to be ignored
-# since it appears to be a specific query file rather than a generated artifact
+# Compiled and build artifacts
+*.cr
 ```
-
-Wait, reconsidering the input - the file `insert_users_query_12345.sql` appears to be a specific SQL query file, not a build artifact or temporary file. Based on rule #6, if the changes contain only source/config files like `.sql`, and there are no build artifacts, dependencies, or temp files, then output should be empty.
-
-(empty - output nothing)
