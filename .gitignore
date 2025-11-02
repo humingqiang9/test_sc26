@@ -1,4 +1,22 @@
 ```
-# Backup files
-*backup_*
+# System files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PowerShell
+*.ps1
 ```
