@@ -4,27 +4,40 @@
 __pycache__/
 *.o
 *.obj
-dist/
-build/
-*.js.map
-*.min.js
 
 # Dependencies
-node_modules/
 .venv/
 venv/
-.env
-.env.local
-.env.*
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
 
 # System files
 .DS_Store
