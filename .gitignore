@@ -1,12 +1,1 @@
-```json
-{
-  "server-config.json": {
-    "ignore": false,
-    "type": "config"
-  },
-  "u3o1t0s2yt.json": {
-    "ignore": false,
-    "type": "config"
-  }
-}
-```
+Nothing should be ignored based on the provided file changes. The only added file is a source code file (.cs) which should not be ignored.
