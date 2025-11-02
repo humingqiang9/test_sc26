@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file `create_user_recipe.rb` is a source code file that should be tracked in version control.
+Nothing to output - the change list contains only a single HTML file (index_4829.html) which is a source/config file, and there are no build artifacts, dependencies, or temp files to ignore.
