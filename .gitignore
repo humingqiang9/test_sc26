@@ -1,5 +1,1 @@
-(numbers_loop_abc123.f90 is a source code file, so no .gitignore rules needed)
-
-```gitignore
-
-```
+*.ps1
