@@ -1,4 +1,5 @@
 ```
-# Configuration files
-*.xml
+# GraphQL schema files are source code - don't ignore them
+# cepshpxh80.graphql
+# user_schema.graphql
 ```
