@@ -1,49 +1,5 @@
-```hcl
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-*.lock.hcl
+(factorial_ytptnaouzm.py is a source file, so no .gitignore rules needed)
 
-# Environment
-.env
-.env.local
-*.env.*
+```python
 
-# Logs
-*.log
-
-# Dependencies
-node_modules/
-vendor/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Build artifacts
-dist/
-build/
-target/
-out/
-
-# Python (if applicable)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-.venv/
-venv/
-.env/
 ```
