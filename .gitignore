@@ -1,1 +1,38 @@
-Nothing should be ignored since the added files are Python source files (.py) which are source code and should be tracked in version control.
+```
+# iOS/Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swiftdeps
+*.dSYM/
+*.o
+*.a
+*.dylib
+*.framework/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+build/
+DerivedData/
+
+# iOS
+*.ipa
+*.app/
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Dependencies
+Pods/
+Carthage/
+```
