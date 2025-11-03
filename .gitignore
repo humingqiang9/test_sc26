@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file `yNbYvNERr7.jl` appears to be a Julia source code file, which should not be ignored.
+```
+# Temporary files
+*.tmp
+temp_*
+
+# PowerShell specific
+*.ps1
+
+# Logs
+*.log
+```
