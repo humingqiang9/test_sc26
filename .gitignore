@@ -1,1 +1,1 @@
-Nothing needs to be ignored based on the provided changes. The added file 'load_and_summary.r' is a source code file that should be tracked in version control.
+Nothing should be ignored based on the provided file changes. The only added file is `hello_scala_xk3m9.scala`, which is a source code file and should not be ignored.
