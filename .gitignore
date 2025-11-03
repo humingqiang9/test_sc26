@@ -1,1 +1,4 @@
-(empty)
+```
+# Generated from Thrift files
+*.thrift
+```
