@@ -1,0 +1,22 @@
+# Generated configuration file
+# Created at: <%= @timestamp %>
+# Random ID: <%= @random_id %>
+# Hostname: <%= @hostname %>
+
+[general]
+config_id = <%= @random_id %>
+generated_at = <%= @timestamp %>
+
+[server]
+hostname = <%= @hostname %>
+port = 8080
+enabled = true
+
+[logging]
+level = INFO
+file = /var/log/app.log
+
+[database]
+host = localhost
+port = 5432
+name = myapp_db
