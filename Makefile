@@ -1,0 +1,32 @@
+# Makefile for compilation and cleanup
+
+# Compiler settings
+CC = gcc
+CFLAGS = -Wall -g
+TARGET = program
+SOURCES = $(wildcard *.c)
+OBJECTS = $(SOURCES:.c=.o)
+
+# Default target
+all: $(TARGET)
+
+# Link objects to create executable
+$(TARGET): $(OBJECTS)
+	$(CC) $(OBJECTS) -o $(TARGET)
+
+# Compile source files to object files
+%.o: %.c
+	$(CC) $(CFLAGS) -c $< -o $@
+
+# Clean build artifacts
+clean:
+	rm -f $(OBJECTS) $(TARGET)
+
+# Clean and rebuild
+rebuild: clean all
+
+# Install (placeholder)
+install:
+	@echo "Install target - customize as needed"
+
+.PHONY: all clean rebuild install
