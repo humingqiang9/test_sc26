@@ -1,10 +1,7 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.ex
+# R-specific temporary files
+*.Rhistory
+.RData
+.Rhistory
+random_*.r
 ```
