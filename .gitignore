@@ -1,4 +1,1 @@
-```
-# Generated from Thrift files
-*.thrift
-```
+Nothing should be ignored based on the provided file changes. The added files (`api_script.py` and `fijnjbvglz.py`) are Python source code files, which should not be ignored.
