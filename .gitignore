@@ -1,22 +1,37 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
 
-# Logs
-*.log
+# Dependencies
+target/
+.libs/
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# PowerShell
-*.ps1
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Scala-specific
+*.tasty
+*.jar
+lib_managed/
+src_managed/
+project/
 ```
