@@ -1,14 +1,4 @@
-```powershell
-# PowerShell modules and dependencies
-Modules/
-# Logs and temp files
-*.log
-*.tmp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
+```
+# Assembly files
+*.asm
 ```
