@@ -1,1 +1,1 @@
-Nothing to output - the change list contains only a source code file (.adb) which should not be ignored.
+Nothing should be ignored based on the provided file changes, as they are only Solidity source files (.sol) which are source code and should be tracked in version control.
