@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added files are a Python source file and a temporary text file, which don't require any special ignore rules.
+Nothing to output - the change list contains only a source code file (.sol) and no build artifacts, dependencies, or temp files that need to be ignored.
