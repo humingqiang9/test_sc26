@@ -1,22 +1,22 @@
 ```
-# System files
-Thumbs.db
-.DS_Store
+# PHP compiled files
+*.php~
 
-# Logs
-*.log
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# PowerShell
-*.ps1
+# System files
+.DS_Store
+Thumbs.db
 ```
