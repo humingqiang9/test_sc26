@@ -1,35 +1,39 @@
 ```
-# Temp files
-*.tmp
-*.swp
-*.swo
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
 
-# Environment files
+# Dependencies
+.venv/
+venv/
 .env
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Backup files
-*~
-.#*
-.*.swp
+# Editors
+.vscode/
+.idea/
 
-# OS generated files
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# System files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-Icon?
-.directory
-.Trashes
-*.nib
-*~
-.\#*
-*#
-*.tmp
-*.bak
-*.swp
-*.swo
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
 ```
