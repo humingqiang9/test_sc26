@@ -1,16 +1,23 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform/
-.terraform.lock.hcl
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+coverage/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+.yarn-cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -20,8 +27,14 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*~
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Testing
+coverage/
+.nyc_output/
 ```
