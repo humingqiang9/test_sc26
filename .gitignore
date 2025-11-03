@@ -1,1 +1,5 @@
-(empty)
+```
+# Temp files
+*.mk
+tmp.*.mk
+```
