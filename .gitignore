@@ -1,19 +1,28 @@
 ```
-# Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfvars.json
-.crud
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.o
+*.so
+*.dll
 
-# Compressed files
-*.zip
+# Images (not ignored as they are part of the project)
+# scatter_plot_9982.png is preserved in git
 
 # Temporary files
 *.tmp
-*.temp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
 
 # Logs
 *.log
+
+# Editors
+.vscode/
+.idea/
 ```
