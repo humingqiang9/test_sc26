@@ -1,4 +1,5 @@
 ```
-# GraphQL
-*.graphql
+# Puppet related
+*.pp.bak
+*.pp~
 ```
