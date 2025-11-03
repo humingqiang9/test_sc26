@@ -1,11 +1,9 @@
 ```
-# Temporary files
-*.tmp
-temp_*
-
-# PowerShell specific
-*.ps1
-
-# Logs
-*.log
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+.terraform/
+.terraform.lock.hcl
 ```
