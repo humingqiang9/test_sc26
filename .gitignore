@@ -1,27 +1,28 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.o
-*.obj
-*.bin
-*.out
+# Chef-specific ignores
+chef_cookbook/.chef/
+chef_cookbook/cookbooks/
+chef_cookbook/roles/
+chef_cookbook/environments/
+chef_cookbook/data_bags/
 
-# Dependencies and build directories
-build/
-dist/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
 ```

@@ -1,0 +1,16 @@
+# Arquivo de Configuração Gerado por Chef
+# Criado em <%= Time.now.strftime("%Y-%m-%d %H:%M:%S") %>
+
+[server]
+port = <%= @port || 8080 %>
+host = "<%= @host || 'localhost' %>"
+debug = <%= @debug || false %>
+
+[database]
+name = "<%= @database_name || 'mydb' %>"
+user = "<%= @db_user || 'admin' %>"
+password = "<%= @db_password || 'secret' %>"
+
+[logging]
+level = "<%= @log_level || 'INFO' %>"
+file = "<%= @log_file || '/var/log/app.log' %>"
