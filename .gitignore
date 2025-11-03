@@ -1,7 +1,33 @@
 ```
-# GraphQL schema files are source code - don't ignore them
-# schema.graphql and f0VAZI6Om07o.graphql should be tracked
+# Data files
+*.csv
 
-# No build artifacts, dependencies, or temp files detected in changes
-# Only GraphQL schema files were added, which are source code
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python virtual environments
+venv/
+.venv/
 ```
