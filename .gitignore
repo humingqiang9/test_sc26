@@ -1,4 +1,11 @@
 ```
-# XML files
-*.xml
+# Temporary files
+*.tmp
+temp_*
+
+# HTML build artifacts
+*.html
+
+# Logs
+*.log
 ```
