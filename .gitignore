@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file 'Function_zlI6kCWA.cs' is a source code file that should be tracked in version control.
+```
+# Temporary shell scripts
+*.sh.swp
+*.sh~
+memory_check_*.sh
+
+# Backup and temp files
+*.tmp
+*.bak
+*~
+```
