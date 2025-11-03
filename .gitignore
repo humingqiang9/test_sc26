@@ -1,23 +1,17 @@
 ```
 # Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-dist/
-build/
-coverage/
+*.pyc
+__pycache__/
 
 # Dependencies
+.venv/
+venv/
 node_modules/
-.pnpm-store/
-.yarn/
-.yarn-cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -27,14 +21,4 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-*.swp
-*~
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Testing
-coverage/
-.nyc_output/
 ```
