@@ -1,3 +1,1 @@
-```
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added files consist of Python source files (.py) and image files (.jpg), which should not be added to .gitignore according to the rules.
