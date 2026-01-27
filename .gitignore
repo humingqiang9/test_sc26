@@ -1,49 +1,6 @@
 ```
-# Web artifacts
-*.html
-
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Build artifacts
-dist/
-build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
