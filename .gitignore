@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The only added file is `jbixezglob.jl`, which appears to be a Julia source code file and should not be ignored.
