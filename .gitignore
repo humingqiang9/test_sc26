@@ -1,8 +1,4 @@
 ```
-# CI/CD
-.gitlab-ci.yml
-
-# YAML files
-*.yml
-*.yaml
+# Build system
+Makefile_*
 ```
