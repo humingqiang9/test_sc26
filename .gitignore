@@ -1,1 +1,49 @@
-(red_div_style.css is a source file, no build artifacts, dependencies, or temp files in the changes)
+```
+# JavaScript/Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Distribution / packaging
+dist/
+build/
+coverage/
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# IDE specific
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Dependencies
+.jspm/
+bower_components/
+
+# Testing
+coverage/
+.nyc_output/
+istanbul/
+.mocha.opts
+
+# Compiled JavaScript
+*.min.js
+*.bundle.js
+
+# Source maps
+*.map
+```
