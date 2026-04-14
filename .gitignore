@@ -1,1 +1,1 @@
-(empty)
+Nothing needs to be added to .gitignore since the only change is adding a Scala source file (.scala), which is a source code file that should not be ignored.
